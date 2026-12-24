@@ -23,7 +23,7 @@ COPY --from=render /website/*.tex .
 RUN lualatex -interaction=nonstopmode -halt-on-error CV.tex
 
 
-# The built tree, which bootc-sealed-vm's Caddy serves.
+# The built tree, which bootc-sealed-VM's Caddy serves.
 FROM scratch
 COPY --from=precompress /precompress/public /
 COPY --from=compile-cv /cv/CV.pdf /CV.pdf
