@@ -12,7 +12,7 @@
 
 ## Build
 
-- Don't suggest docker buildx, `--cache-from`, or other layer caching. bootc-sealed-VM's AGENTS.md says why.
+- Don't suggest docker buildx, `--cache-from`, or other layer caching. sealed-Go-Linux's AGENTS.md says why.
 
 ## Publishing
 
@@ -45,7 +45,7 @@ The author settled these on 2026-11-10 while applying an audit. Treat each as de
 - The line under the homepage's name is the degree line (`.about-degree`), since `role` names an experience title. It and the bio both say "the University of Illinois Chicago".
 - The contact partial is `contact.html`, named for `data/contact.yaml`.
 - The CV writes each education and experience entry with `\subheading` inside an `unlabeledlist` environment defined by `\newenvironment`, named for its unlabeled items since Technical Skills also uses it, because enumitem's `\newlist` gives the list its own depth and drops the nested bullets' `\labelitemii` and `\setlist[itemize,2]` styling.
-- README.md says the build precompresses the site's frontend code and leaves the file types to bootc-sealed-VM's `build-site`.
+- README.md says the build precompresses the site's frontend code and leaves the file types to sealed-Go-Linux's `build-site`.
 - The stylesheet writes each square box as `width` plus `aspect-ratio: 1`. `--side-padding` and `--nav-link-side-padding` state that `.nav-home`'s text aligns with the main content's edge.
 - `data/education.yaml:2` names the three fields the degree line prints, as a warning where the author edits the row. `latex-escape-url.tex` names none of the characters `contact.html` rejects.
 - The entity-typing item says the author added distributed training.
